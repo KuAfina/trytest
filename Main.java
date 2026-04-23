@@ -4,7 +4,7 @@ public class Main {
     public static void main(String[] args) {
 
         // Print message
-        System.out.println("Hello, welcome to Java!");
+        System.out.println("Hasuku");
 
         // Create scanner object
         Scanner input = new Scanner(System.in);
